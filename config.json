@@ -1,0 +1,130 @@
+{
+    "language": "vi",
+    "DeveloperMode": true,
+    "autoCreateDB": true,
+    "iconUnsend": {
+        "status": true,
+        "icon": ""
+    },
+    "notiGroup": false,
+    "NOTIFICATION": true,
+    "YASSIN": false,
+    "allowInbox": true,
+    "commandDisabled": [],
+    "eventDisabled": [],
+    "BOTNAME": "ٕ  󰟣 ⌯ 𝗠𝗲𝗹𝗶𝗼𝗱𝗮𝘀  - 𝐁𝐨𝐭  ┊🤍",
+    "AMDIN_NAME": "SAIM",
+    "FACEBOOK_ADMIN": "https://www.facebook.com/x.saim.x.x",
+    "PREFIX": ".",
+    "ADMINBOT": [
+        "61585614410441",
+        "61585129137065",
+        "61583354430187",
+        "61584422264396",
+        "61584588192317",
+        "61586632387256",
+        "61586273068459",
+        "61586762791179"
+    ],
+    "NDH": [
+        ""
+    ],
+    "DATABASE": {
+        "sqlite": {
+            "storage": "data.sqlite"
+        }
+    },
+    "APPSTATEPATH": "appstate.json",
+    "FCAOption": {
+        "forceLogin": true,
+        "listenEvents": true,
+        "pauseLog": true,
+        "logLevel": "error",
+        "selfListen": false,
+        "autoMarkDelivery": true,
+        "autoMarkRead": true,
+        "userAgent": "Mozilla/5.0 (Linux; Android 9; SM-G960F Build/PPR1.180610.011; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/74.0.3729.157 Mobile Safari/537.36 [FB_IAB/FB4A;FBAV/222.0.0.48.113;]"
+    },
+    "version": "1.2.14",
+    "cave": {
+        "cooldownTime": 100000
+    },
+    "daily": {
+        "cooldownTime": 540000,
+        "rewardCoin": 500
+    },
+    "math": {
+        "WOLFRAM": "T8J8YV-H265UQ762K"
+    },
+    "menu": {
+        "autoUnsend": {
+            "status": true,
+            "timeOut": 60
+        },
+        "sendAttachments": {
+            "status": true,
+            "random": true,
+            "url": "https://i.imgur.com/LKkw8SL.jpg"
+        }
+    },
+    "minecraft": {
+        "APIKEY": ""
+    },
+    "randomname": {
+        "APIKEY": "mi451266190"
+    },
+    "subnau": {
+        "APIKEY": ""
+    },
+    "tikinfo": {
+        "apikey": "fOeckmtu"
+    },
+    "xidach": {
+        "maxPlayers": 5,
+        "normalWinBonus": 1,
+        "superWinBonus": 2,
+        "epicWinBonus": 4
+    },
+    "log": {
+        "enable": true
+    },
+    "spam": {
+        "spamDelay": 2
+    },
+    "subnautica": {
+        "APIKEY": ""
+    },
+    "adminOnly": false,
+    "اوامر": {
+        "autoUnsend": false,
+        "delayUnsend": 60
+    },
+    "بنك": {
+        "APIKEY": "chinhdz"
+    },
+    "هلب": {
+        "autoUnsend": true,
+        "delayUnsend": 300
+    },
+    "تاريخ": {
+        "cooldownTime": 200000000
+    },
+    "الرانك": {
+        "autoUnsend": true,
+        "unsendMessageAfter": 5
+    },
+    "كهف": {
+        "cooldown": 2000000000
+    },
+    "لقب": {
+        "APIKEY": "mi451266190"
+    },
+    "طقس": {
+        "OPEN_WEATHER": "c4ef85b93982d6627681b056e24bd438",
+        "cooldownTime": 30000
+    },
+    "ط§ظˆط§ظ…ط±": {
+        "autoUnsend": true,
+        "delayUnsend": 300
+    }
+}

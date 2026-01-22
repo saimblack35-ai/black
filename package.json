@@ -1,0 +1,10 @@
+{
+  "type": "commonjs",
+  "dependencies": {
+    "@dongdev/fca-unofficial": "^1.0.0",
+    "chalk": "^4.1.2",
+    "moment-timezone": "^0.5.43",
+    "cheerio": "^1.0.0-rc.12",
+    "axios": "^1.6.0"
+  }
+}
